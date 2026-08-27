@@ -1,0 +1,280 @@
+%------------------------
+% Resume Template
+% Author : Anubhav Singh
+% Github : https://github.com/xprilion
+% License : MIT
+%------------------------
+
+\documentclass[a4paper,20pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.45in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{rm}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\Large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Subsections formatting
+\titleformat{\subsection}
+  {\normalfont\large}
+  {}
+  {0pt}
+  {}
+
+% Custom command for subsections with a line
+\newcommand{\subsectionline}[1]{%
+  \vspace{2pt}
+  \subsection*{#1}
+  \vspace{-14pt}
+  \noindent\rule{\textwidth}{0.4pt}\par
+  \vspace{-6pt}
+}
+% Adjust spacing around subsections
+\titlespacing{\subsection}
+  {-2pt}{-4pt}{6pt} % {left}{before}{after}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeItemWithoutTitle}[1]{
+  \item\small{
+    {#1\vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------------------------
+%%%%%%  CV STARTS HERE  %%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{{\LARGE Georgios (George) Vassilakis}} & Email: \href{mailto:}{gv321@cam.ac.uk}\\
+  \href{www.linkedin.com/in/george-vassilakis2/}{LinkedIn: www.linkedin.com/in/george-vassilakis2}\\
+  \href{https://scholar.google.com/citations?user=KYnQtF4AAAAJ&hl=en}{Google Scholar: Georgios N. Vassilakis} \\
+\end{tabular*}
+
+%-----------EDUCATION-----------------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{University of Cambridge}{Cambridge, UK}
+{PhD - Applied Mathematics and Theoretical Physics (DAMTP) \& Institute of Astronomy}{Sep 2025 - Present}
+\resumeItemListStart
+\resumeItemWithoutTitle{Current Research Topic: ML imaging techniques for advancements in astrophysics (NeRF applications).}
+\resumeItemListEnd
+\resumeSubheading
+{Northeastern University}{Boston, MA}
+{Bachelor of Science - Applied Physics (with Honors); \textit{summa cum laude}}{Sep 2021 - May 2025}
+\resumeItemListStart
+\resumeItemWithoutTitle{Astrophysics Concentration, Data Science Minor}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%%%    
+%\vspace{-10pt}
+%
+%\section{Skills}
+%	\resumeSubHeadingListStart
+%	\resumeSubItem{Programming}{~~Python, UNIX/Linux, Git/Github, Bash/Shell, TensorFlow, Pandas, NumPy, Matplotlib}
+%	\resumeSubItem{Research}{~~~~~~~~~Astrophysics, Data Science, Scientific Machine Learning, Deep Operator Networks, Mathematics}
+%
+%\resumeSubHeadingListEnd
+%%%
+\vspace{-5pt}
+\section{Research Experience}
+  \resumeSubHeadingListStart
+      \resumeSubheading{NASA - Jet Propulsion Laboratory}{Pasadena, CA}
+    {Astrophysics Research Intern (Full-time)}{Jun 2025 - Aug 2025}
+    \resumeItemListStart
+        \resumeItemWithoutTitle{}
+          {Developed end-to-end optics and strong gravitational lensing simulation pipeline for NASA's upcoming Habitable Worlds Observatory (HWO), now open-source on \href{https://github.com/nasa-jpl/hwo-slaps}{\textbf{NASA-JPL Github}}. Contributed hexagonal-Zernike polynomial feature for segmented telescope mirrors to the open-source imaging software HCIPy.}
+          \resumeItemWithoutTitle{}
+          {Estimating optics stability and engineering requirements to detect dark matter subhalos in the $\sim 10^7\,M_\odot$ regime, enabling constraints on competing dark-matter models. Manuscript for study in prep.}
+      \resumeItemListEnd
+    \resumeSubheading
+		{Northeastern College of Science - McCleary Group}{Boston, MA}
+		{Astrophysics Research Assistant (Full-time for 6 months, then part-time)}{Jan 2023 -  Present}
+		\resumeItemListStart
+        \resumeItemWithoutTitle{}
+          {Continued work post-co-op with NASA’s SuperBIT data reduction team, processing 30+ galaxy clusters worth of data collected during the Spring 2023 flight. Key author on two manuscripts showcasing \textbf{the first dark matter mass maps and lensing analyses from the stratosphere}: Lensing in the Blue III (arXiv:2603.18376) and Lensing in the Blue IV (in preparation).}
+          \resumeItemWithoutTitle{}
+            {Lead developer of \href{https://github.com/GeorgeVassilakis/SMPy}{\textbf{Shear Mapping in Python (SMPy)}} package, an open-source, accessible tool for creating mass maps from weak lensing data. Kaiser-Squires, aperture mass, and (first public implementation of) Euclid's KS+ algorithms.}
+            \resumeItemWithoutTitle{}
+          {Took shifts operating NASA telescope during flight, an active member of the data reduction team. Significant contributing author of SuperBIT forecasting paper published in The Astronomical Journal.}
+
+		\resumeItemListEnd
+  \vspace{-2pt}
+    \resumeSubheading{Northeastern College of Engineering - Juner Zhu Group}{Boston, MA}
+    {Scientific Machine Learning Research Co-op (Full-time)}{Jan 2024 - Oct 2024}
+    \resumeItemListStart
+        \resumeItemWithoutTitle{}
+          {Developed Scientific Machine Learning models in Python to model the governing equations of solid-state batteries.}
+          \resumeItemWithoutTitle{}
+          {Implemented coupled, time-evolving Deep Operator Networks (DeepONets) to model ion transport and kinematics.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------------
+\vspace{-5pt}
+\section{Publications \& Research Products}
+
+\subsection*{First-Author Papers}
+\begin{itemize}
+\vspace{2pt}
+    \item \textbf{Georgios N. Vassilakis}, Jacqueline E. McCleary, Maya Amit, Sayan Saha. \textit{Shear Mapping in Python (SMPy): Modular, Extensible, and Accessible Dark Matter Mapping}. 2026, \href{https://github.com/openjournals/joss-reviews/issues/10928}{Journal of Open Source Software (in review)}.
+\end{itemize}
+
+\subsection*{Major-Contribution Co-Authored Papers}
+\begin{itemize}
+    \item Sayan Saha, Jacqueline E. McCleary, Spencer W. Everett, Maya Amit, \textbf{Georgios N. Vassilakis}, \textit{et al.} \textit{Lensing in the Blue III: Weak Lensing Shape Catalogs of 30 Merging Galaxy Clusters}. 2026, \href{https://arxiv.org/abs/2603.18376}{arXiv:2603.18376}; in review at The Astrophysical Journal.
+    \item Wei Li, Ruqing Fang, Junning Jao, \textbf{Georgios N. Vassilakis}, Juner Zhu. \textit{Tutorial: Physics-Informed Machine Learning Methods of Computing 1D Phase-Field Models}. 2024, APL Machine Learning, 2(3).
+    \item Jacqueline E. McCleary, Spencer W. Everett, Mohamed M. Shaaban, Ajay S. Gill, \textbf{Georgios N. Vassilakis}, Eric M. Huff, Richard J. Massey, \textit{et al.} \textit{Lensing in the Blue. II. Estimating the Sensitivity of Stratospheric Balloons to Weak Gravitational Lensing}. 2023, The Astronomical Journal, 166, 134.
+\end{itemize}
+
+\subsection*{Additional Co-Authored Papers}
+\begin{itemize}
+    \item Philippe Voyer, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{Multi-Sensor Fusion for Fine-Guidance and Milliarcsecond-Level Attitude Estimation of Balloon-Borne Telescope}. 2026, \href{https://arxiv.org/abs/2607.28816}{arXiv:2607.28816}.
+    \item Ajay S. Gill, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{SuperBIT Superpressure Flight Instrument Overview and Performance: Near-Diffraction-Limited Astronomical Imaging from the Stratosphere}. 2024, The Astronomical Journal, 168, 85.
+    \item Ellen L. Sirks, Richard J. Massey, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{Data Downloaded via Parachute from a NASA Super-Pressure Balloon}. 2023, Aerospace, 10(11), 960.
+\end{itemize}
+
+\subsection*{Co-Authored Conference Proceedings}
+\begin{itemize}
+    \item Philippe Voyer, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{From SuperBIT to GigaBIT: Informing Next-Generation Balloon-Borne Telescope Design with Fine Guidance System Flight Data}. 2024, Proc. SPIE 13094, Ground-Based and Airborne Telescopes X, 130944Z.
+    \item Emaad Paracha, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{Overview of Communications and Observation Strategies in the Stratosphere for the Super Pressure Balloon-Borne Imaging Telescope (SuperBIT)}. 2024, Proc. SPIE 13094, Ground-Based and Airborne Telescopes X, 1309414.
+    \item Susan F. Redmond, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{To the Stratosphere and Beyond! Super-Pressure Balloon Flight Overview for the Super-Pressure Balloon-Borne Imaging Telescope (SuperBIT)}. 2024, Proc. SPIE 13094, Ground-Based and Airborne Telescopes X, 130942P.
+\end{itemize}
+
+\subsection*{Community White Papers}
+\begin{itemize}
+    \item Vincent Van Eylen, Richard Massey, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{Transformational Astrophysics and Exoplanet Science with Habitable Worlds Observatory's High Resolution Imager}. 2025, \href{https://arxiv.org/abs/2512.16416}{arXiv:2512.16416}.
+\end{itemize}
+
+
+%-----------Presentations-----------------
+\vspace{-5pt}
+\section{Research Presentations}
+
+\subsection*{Invited Presentations}
+\resumeSubHeadingListStart
+\resumeSubItem{Requirements on HRI Imaging PSF for Dark Matter Subhalo Detection}{Invited presentation, \href{https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/hwo-sig-seminar-11-feb-2026/}{NASA Habitable Worlds Observatory Science Interest Group Seminar}, virtual. Feb. 2026.}
+\vspace{2pt}
+
+\resumeSubItem{HWO-SLAPS: An End-to-End Pipeline for Dark Matter Subhalo Detectability and Optics Tests}{Invited presentation, NASA Goddard Space Flight Center, virtual. Nov. 2025.}
+\vspace{2pt}
+
+\resumeSubItem{HWO-SLAPS: An End-to-End Pipeline for Dark Matter Subhalo Detectability and Optics Tests}{Invited presentation, Adelphi University, Department of Physics, virtual. Sep. 2025.}
+\resumeSubHeadingListEnd
+
+\subsection*{Contributed Conference Talks}
+\resumeSubHeadingListStart
+\resumeSubItem{Determining PSF Stability Requirements for Low-Mass Dark Matter Subhalo Detection with the Habitable Worlds Observatory}{Contributed talk, \href{https://uobevents-national-astronomy-meeting-2026.eventsairsite.com/programme}{UK National Astronomy Meeting}, Birmingham, UK. 24 Jul. 2026.}
+\resumeSubHeadingListEnd
+
+\subsection*{Conference Posters}
+\resumeSubHeadingListStart
+\resumeSubItem{Forecasting PSF Stability Requirements for Low-Mass Dark Matter Subhalo Detection with the Habitable Worlds Observatory}{Poster, SPIE Astronomical Telescopes + Instrumentation, Copenhagen, Denmark. Jul. 2026.}
+\resumeSubHeadingListEnd
+
+\subsection*{University Research Exhibitions}
+\resumeSubHeadingListStart
+\resumeSubItem{Shear Mapping in Python (SMPy): Modular, Extensible, and Accessible Dark Matter Mapping}{Poster, Research, Innovation, Scholarship, and Entrepreneurial (RISE) Expo, Northeastern University. Apr. 2025.}
+\vspace{2pt}
+
+\resumeSubItem{Physics-Informed Neural Networks for Modeling Solid-State Batteries for Space Exploration}{Poster, Research, Innovation, Scholarship, and Entrepreneurial (RISE) Expo, Northeastern University. Apr. 2024.}
+\resumeSubHeadingListEnd
+
+%-----------Service-----------------
+\vspace{-5pt}
+\section{Academic \& Professional Service}
+\resumeSubHeadingListStart
+\resumeSubItem{Scientific Organising Committee}{Habitable Worlds Observatory session, \href{https://uobevents-national-astronomy-meeting-2026.eventsairsite.com/programme}{UK National Astronomy Meeting}, Birmingham, UK. Jul. 2026.}
+\resumeSubHeadingListEnd
+
+%-----------Outreach-----------------
+\vspace{-5pt}
+\section{Public Engagement \& Outreach}
+\resumeSubHeadingListStart
+\resumeSubItem{From Idea to Orbit: How NASA Makes Space Exploration a Reality}{Public lecture, Public Open Evening, Institute of Astronomy, University of Cambridge. Jan. 2026.}
+\vspace{2pt}
+
+\resumeSubItem{International Women's Day School Outreach}{Group leader for astronomy workshops with schoolchildren, Institute of Astronomy, University of Cambridge. Mar. 2026.}
+\resumeSubHeadingListEnd
+
+%-----------Awards-----------------
+\vspace{-5pt}
+\section{Honors \& Awards}
+\resumeSubHeadingListStart
+\resumeSubItem{AJC Merit Research Scholarship}{\textbf{\$28,600}; Northeastern Undergraduate Research and Fellowships.}
+\vspace{2pt}
+
+\resumeSubItem{Physics Department Co-op Research Fellowship}{\textbf{\$6,500}; Northeastern Department of Physics.}
+\vspace{2pt}
+
+\resumeSubItem{Project-Based Exploration for the Advancement of Knowledge (PEAK) Summit Award}{\textbf{\$3,000}; Northeastern University Office of Undergraduate Research and Fellowships.}
+\resumeSubHeadingListEnd
+
+%-----------Coursework-----------------
+%\vspace{-5pt}
+%\section{Coursework}
+%\resumeSubHeadingListStart
+%\resumeSubItem{Graduate Level (5XXX)}{Advanced Astrophysics Topics (Spring 2025), Principles of Experimental Physics (Spring 2025)}
+%\vspace{2pt}
+%\resumeSubItem{Advanced Level (4XXX)}{Machine Learning/Data Mining 1, Multimessenger Astrophysics, Astronomical Data Mining, Thermodynamics \& Statistical Mechanics, Astrophysics Directed Study, Practical Neural Networks (Spring 2025)}
+%\vspace{2pt}
+%\resumeSubItem{Upper-Intermediate Level (3XXX)}{Foundations of Data Science, Astrophysical Processes, Advanced Physics Lab, Electricity \& Magnetism 1 \& 2, The Reality of Illusions, Advanced Writing in the Sciences (Spring 2025)}
+%\vspace{2pt}
+%\resumeSubHeadingListEnd
+
+\end{document}
