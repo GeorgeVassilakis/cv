@@ -26,9 +26,9 @@
 % Adjust margins
 \addtolength{\oddsidemargin}{-0.530in}
 \addtolength{\evensidemargin}{-0.375in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.45in}
-\addtolength{\textheight}{1in}
+\addtolength{\textwidth}{1.05in}
+\addtolength{\topmargin}{-.55in}
+\addtolength{\textheight}{1.14in}
 
 \urlstyle{rm}
 
@@ -58,7 +58,7 @@
 }
 % Adjust spacing around subsections
 \titlespacing{\subsection}
-  {-2pt}{-4pt}{6pt} % {left}{before}{after}
+  {-2pt}{0pt}{4pt} % {left}{before}{after}
 
 %-------------------------
 % Custom commands
@@ -75,11 +75,11 @@
 }
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-1pt}\item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{#3} & \textit{#4} \\
-    \end{tabular*}\vspace{-5pt}
+    \end{tabular*}\vspace{-1pt}
 }
 
 \newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
@@ -88,8 +88,8 @@
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=3pt, itemsep=2pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 
 %-----------------------------
 %%%%%%  CV STARTS HERE  %%%%%%
@@ -98,10 +98,16 @@
 
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{{\LARGE Georgios (George) Vassilakis}} & Email: \href{mailto:}{gv321@cam.ac.uk}\\
-  \href{www.linkedin.com/in/george-vassilakis2/}{LinkedIn: www.linkedin.com/in/george-vassilakis2}\\
-  \href{https://scholar.google.com/citations?user=KYnQtF4AAAAJ&hl=en}{Google Scholar: Georgios N. Vassilakis} \\
+  \textbf{{\LARGE Georgios (George) Vassilakis}} &
+  \href{https://www.linkedin.com/in/george-vassilakis2/}{LinkedIn}
+  \enspace\textperiodcentered\enspace
+  \href{https://scholar.google.com/citations?user=KYnQtF4AAAAJ&hl=en}{Google Scholar}
+  \enspace\textperiodcentered\enspace
+  \href{mailto:gv321@cam.ac.uk}{gv321@cam.ac.uk} \\
 \end{tabular*}
+
+\begingroup
+\setlist[itemize,1]{topsep=3pt, itemsep=4pt, parsep=0pt}
 
 %-----------EDUCATION-----------------
 \section{Education}
@@ -110,7 +116,7 @@
 {University of Cambridge}{Cambridge, UK}
 {PhD - Applied Mathematics and Theoretical Physics (DAMTP) \& Institute of Astronomy}{Sep 2025 - Present}
 \resumeItemListStart
-\resumeItemWithoutTitle{Current Research Topic: ML imaging techniques for advancements in astrophysics (NeRF applications).}
+\resumeItemWithoutTitle{Research focus: Machine learning for astronomical imaging and spectroscopy.}
 \resumeItemListEnd
 \resumeSubheading
 {Northeastern University}{Boston, MA}
@@ -133,54 +139,58 @@
 \vspace{-5pt}
 \section{Research Experience}
   \resumeSubHeadingListStart
-      \resumeSubheading{NASA - Jet Propulsion Laboratory}{Pasadena, CA}
-    {Astrophysics Research Intern (Full-time)}{Jun 2025 - Aug 2025}
-    \resumeItemListStart
-        \resumeItemWithoutTitle{}
-          {Developed end-to-end optics and strong gravitational lensing simulation pipeline for NASA's upcoming Habitable Worlds Observatory (HWO), now open-source on \href{https://github.com/nasa-jpl/hwo-slaps}{\textbf{NASA-JPL Github}}. Contributed hexagonal-Zernike polynomial feature for segmented telescope mirrors to the open-source imaging software HCIPy.}
-          \resumeItemWithoutTitle{}
-          {Estimating optics stability and engineering requirements to detect dark matter subhalos in the $\sim 10^7\,M_\odot$ regime, enabling constraints on competing dark-matter models. Study available as \href{https://arxiv.org/abs/2610.02315}{arXiv:2610.02315}; submitted to RAS Techniques and Instruments.}
+    \resumeSubheading{University of Cambridge}{Cambridge, UK}
+      {PhD Researcher, DAMTP \& Institute of Astronomy}{Sep 2025 - Present}
+      \resumeItemListStart
+        \resumeItemWithoutTitle{Developed \href{https://arxiv.org/abs/2611.21798}{\textbf{Spectro-Spatial Survey Fusion}}, a method that combines telescope images and spectra in a shared model of the sky. It enables astronomers to estimate spectra where only imaging is available and predict what other telescopes would observe without refitting.}
+        \resumeItemWithoutTitle{Built \textbf{TheCube's} large-scale training pipeline in PyTorch with custom Triton kernels, fitting the model to nearly a billion data points on a single NVIDIA B200 GPU.}
+        \resumeItemWithoutTitle{First-author paper on TheCube accepted for poster presentation at the \href{https://representations-physical-sciences.github.io/workshop-2026/papers/paper-131.html}{NeurIPS 2026 RPS workshop}.}
       \resumeItemListEnd
-    \resumeSubheading
-		{Northeastern College of Science - McCleary Group}{Boston, MA}
-		{Astrophysics Research Assistant (Full-time for 6 months, then part-time)}{Jan 2023 -  Present}
-		\resumeItemListStart
-        \resumeItemWithoutTitle{}
-          {Continued work post-co-op with NASA’s SuperBIT data reduction team, processing 30+ galaxy clusters worth of data collected during the Spring 2023 flight. Key author on two manuscripts showcasing \textbf{the first dark matter mass maps and lensing analyses from the stratosphere}: Lensing in the Blue III (arXiv:2603.18376) and Lensing in the Blue IV (\href{https://arxiv.org/abs/2610.07244}{arXiv:2610.07244}; submitted to ApJ Letters).}
-          \resumeItemWithoutTitle{}
-            {Lead developer of \href{https://github.com/GeorgeVassilakis/SMPy}{\textbf{Shear Mapping in Python (SMPy)}} package, an open-source, accessible tool for creating mass maps from weak lensing data. Kaiser-Squires, aperture mass, and (first public implementation of) Euclid's KS+ algorithms.}
-            \resumeItemWithoutTitle{}
-          {Took shifts operating NASA telescope during flight, an active member of the data reduction team. Significant contributing author of SuperBIT forecasting paper published in The Astronomical Journal.}
-
-		\resumeItemListEnd
+    \resumeSubheading{NASA - Jet Propulsion Laboratory}{Pasadena, CA}
+      {Astrophysics Research Intern (Full-time)}{Jun 2025 - Aug 2025}
+      \resumeItemListStart
+        \resumeItemWithoutTitle{Built \href{https://github.com/nasa-jpl/hwo-slaps}{\textbf{HWO-SLAPS}}, an open-source simulation pipeline that forecasts which dark matter subhalos NASA's Habitable Worlds Observatory could detect through gravitational lensing. Contributed segmented-mirror modeling to \href{https://github.com/ehpor/hcipy}{HCIPy}.}
+        \resumeItemWithoutTitle{Estimated the optical calibration needed to detect subhalos near $10^7\,M_\odot$ in selected systems. \href{https://arxiv.org/abs/2610.02315}{First-author study} submitted to RAS Techniques and Instruments (RASTI).}
+      \resumeItemListEnd
+    \resumeSubheading{Northeastern College of Science - McCleary Group}{Boston, MA}
+      {Astrophysics Research Assistant (Full-time for 6 months, then part-time)}{Jan 2023 - Present}
+      \resumeItemListStart
+        \resumeItemWithoutTitle{Led development of \href{https://github.com/GeorgeVassilakis/SMPy}{\textbf{Shear Mapping in Python (SMPy)}}, the open-source package SuperBIT used to produce the \href{https://arxiv.org/html/2610.07244v2}{first~dark matter mass maps from the stratosphere} using weak gravitational lensing. Published in \href{https://doi.org/10.21105/joss.10928}{JOSS}, SMPy includes the first public implementation of Euclid's full KS+ algorithm.}
+        \resumeItemWithoutTitle{Reduced SuperBIT images of 30 galaxy clusters and co-authored the \href{https://doi.org/10.3847/1538-4357/aea6a5}{galaxy shape catalog} and mass-mapping study.}
+        \resumeItemWithoutTitle{Took a solo observing shift during SuperBIT's 2023 flight and co-authored its weak-lensing sensitivity study.}
+      \resumeItemListEnd
   \vspace{-2pt}
     \resumeSubheading{Northeastern College of Engineering - Juner Zhu Group}{Boston, MA}
-    {Scientific Machine Learning Research Co-op (Full-time)}{Jan 2024 - Oct 2024}
-    \resumeItemListStart
-        \resumeItemWithoutTitle{}
-          {Developed Scientific Machine Learning models in Python to model the governing equations of solid-state batteries.}
-          \resumeItemWithoutTitle{}
-          {Implemented coupled, time-evolving Deep Operator Networks (DeepONets) to model ion transport and kinematics.}
+      {Scientific Machine Learning Research Co-op (Full-time)}{Jan 2024 - Oct 2024}
+      \resumeItemListStart
+        \resumeItemWithoutTitle{Developed physics-informed models in Python for a NASA Ames-funded project on solid-state batteries.}
+        \resumeItemWithoutTitle{Implemented coupled Deep Operator Networks (DeepONets) to model ion transport and material motion over time.}
       \resumeItemListEnd
 
 \resumeSubHeadingListEnd
+
+\endgroup
 
 %-----------PUBLICATIONS-----------------
 \vspace{-5pt}
 \section{Publications \& Research Products}
 
+\begingroup
+\small
 \subsection*{First-Author Publications}
 \begin{itemize}
 \vspace{2pt}
-    \item \textbf{Georgios N. Vassilakis}, Susan F. Redmond, Jason D. Rhodes, Richard J. Massey, Qiuhan He. \textit{Point spread function requirements for dark matter subhalo detection with the Habitable Worlds Observatory}. 2026, \href{https://arxiv.org/abs/2610.02315}{arXiv:2610.02315}; submitted to RAS Techniques and Instruments.
-    \item \textbf{Georgios N. Vassilakis}, Jacqueline E. McCleary, Maya Amit, Sayan Saha. \textit{Shear Mapping in Python (SMPy): Modular, Extensible, and Accessible Dark Matter Mapping}. 2026, \href{https://github.com/openjournals/joss-reviews/issues/10928}{Journal of Open Source Software (in review)}.
+    \item \textbf{Georgios N. Vassilakis}, Miles Cranmer, Vasily Belokurov. \textit{Spectro-Spatial Survey Fusion}. 2026, \href{https://arxiv.org/abs/2611.21798}{arXiv:2611.21798}, submitted to Monthly Notices of the Royal Astronomical Society (MNRAS).
+    \item \textbf{Georgios N. Vassilakis}, Miles Cranmer, Vasily Belokurov. \textit{A Catalog-Free Spatio-Spectral Representation of the Sky}. 2026, \href{https://representations-physical-sciences.github.io/workshop-2026/papers/paper-131.html}{NeurIPS Workshop on Representations for the Physical Sciences (RPS)}, accepted for poster presentation.
+    \item \textbf{Georgios N. Vassilakis}, Susan F. Redmond, Jason D. Rhodes, Richard J. Massey, Qiuhan He. \textit{Point spread function requirements for dark matter subhalo detection with the Habitable Worlds Observatory}. 2026, \href{https://arxiv.org/abs/2610.02315}{arXiv:2610.02315}; submitted to RAS Techniques and Instruments (RASTI).
+    \item \textbf{Georgios N. Vassilakis}, Jacqueline E. McCleary, Maya Amit, Sayan Saha. \textit{Shear Mapping in Python (SMPy): Modular, Extensible, and Accessible Dark Matter Mapping}. 2026, \href{https://doi.org/10.21105/joss.10928}{Journal of Open Source Software, 11(126), 10928}, \href{https://arxiv.org/abs/2611.00225}{arXiv:2611.00225}.
     \item \textbf{Georgios N. Vassilakis}, Susan F. Redmond, Jason D. Rhodes, Richard J. Massey, Qiuhan He. \textit{Forecasting PSF Stability Requirements for Low-Mass Dark Matter Subhalo Detection with the Habitable Worlds Observatory}. 2026, \href{https://doi.org/10.1117/12.3103977}{Proc. SPIE, Space Telescopes and Instrumentation 2026: Optical, Infrared, and Millimeter Wave}.
 \end{itemize}
 
 \subsection*{Major-Contribution Publications}
 \begin{itemize}
     \item Sayan Saha, Maya Amit, Jacqueline E. McCleary, \textbf{Georgios N. Vassilakis}, \textit{et al.} \textit{Lensing in the Blue IV: The First Weak Gravitational Lensing Maps from the Stratosphere}. 2026, \href{https://arxiv.org/abs/2610.07244}{arXiv:2610.07244}; submitted to The Astrophysical Journal Letters.
-    \item Sayan Saha, Jacqueline E. McCleary, Spencer W. Everett, Maya Amit, \textbf{Georgios N. Vassilakis}, \textit{et al.} \textit{Lensing in the Blue III: Weak Lensing Shape Catalogs of 30 Merging Galaxy Clusters}. 2026, \href{https://arxiv.org/abs/2603.18376}{arXiv:2603.18376}; in review at The Astrophysical Journal.
+    \item Sayan Saha, Jacqueline E. McCleary, Spencer W. Everett, Maya Amit, \textbf{Georgios N. Vassilakis}, \textit{et al.} \textit{Lensing in the Blue. III. Weak-lensing Shape Catalogs of 30 Merging Galaxy Clusters}. 2026, \href{https://doi.org/10.3847/1538-4357/aea6a5}{The Astrophysical Journal, 1011(1), 102}, \href{https://arxiv.org/abs/2603.18376}{arXiv:2603.18376}.
     \item Wei Li, Ruqing Fang, Junning Jiao, \textbf{Georgios N. Vassilakis}, Juner Zhu. \textit{Tutorials: Physics-Informed Machine Learning Methods of Computing 1D Phase-Field Models}. 2024, APL Machine Learning, 2(3).
     \item Jacqueline E. McCleary, Spencer W. Everett, Mohamed M. Shaaban, Ajay S. Gill, \textbf{Georgios N. Vassilakis}, Eric M. Huff, Richard J. Massey, \textit{et al.} \textit{Lensing in the Blue. II. Estimating the Sensitivity of Stratospheric Balloons to Weak Gravitational Lensing}. 2023, The Astronomical Journal, 166, 134.
 \end{itemize}
@@ -198,36 +208,43 @@
     \item Vincent Van Eylen, Richard Massey, \textit{et al.}, including \textbf{Georgios N. Vassilakis}. \textit{Transformational Astrophysics and Exoplanet Science with Habitable Worlds Observatory's High Resolution Imager}. 2025, \href{https://arxiv.org/abs/2512.16416}{arXiv:2512.16416}.
 \end{itemize}
 
+\endgroup
 
 %-----------Presentations-----------------
 \vspace{-5pt}
 \section{Research Presentations}
 
-\subsection*{Invited Presentations}
+\subsection*{Invited Talks}
 \resumeSubHeadingListStart
-\resumeSubItem{Requirements on HRI Imaging PSF for Dark Matter Subhalo Detection}{Invited presentation, \href{https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/hwo-sig-seminar-11-feb-2026/}{NASA Habitable Worlds Observatory Science Interest Group Seminar}, virtual. Feb. 2026.}
-\vspace{2pt}
+\resumeSubItem{Detecting Low Mass Dark Matter Subhaloes}{\href{https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/hwo-sig-seminar-16-dec-2026/}{NASA Habitable Worlds Observatory Science Interest Group Seminar}, virtual. Dec. 2026 (scheduled). Host: Richard Massey.}
+\vspace{1pt}
 
-\resumeSubItem{HWO-SLAPS: An End-to-End Pipeline for Dark Matter Subhalo Detectability and Optics Tests}{Invited presentation, NASA Goddard Space Flight Center, virtual. Nov. 2025.}
-\vspace{2pt}
+\resumeSubItem{Introduction to Agentic Workflows}{\href{https://www.kicc.cam.ac.uk/events/kavli-science-themed-meetings/agentic-workflows-astronomy-and-beyond}{Agentic Workflows in Astronomy and Beyond}, Kavli Science Focus Meeting, Cambridge, UK. Nov. 2026. Host: Hiranya Peiris.}
+\vspace{1pt}
 
-\resumeSubItem{HWO-SLAPS: An End-to-End Pipeline for Dark Matter Subhalo Detectability and Optics Tests}{Invited presentation, Adelphi University, Department of Physics, virtual. Sep. 2025.}
+\resumeSubItem{Requirements on HRI Imaging PSF for Dark Matter Subhalo Detection}{\href{https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/hwo-sig-seminar-11-feb-2026/}{NASA Habitable Worlds Observatory Science Interest Group Seminar}, virtual. Feb. 2026. Host: Aki Roberge.}
+\vspace{1pt}
+
+\resumeSubItem{HWO-SLAPS: An End-to-End Pipeline for Dark Matter Subhalo Detectability and Optics Tests}{NASA Goddard Space Flight Center, virtual. Nov. 2025. Host: Jason Rhodes.}
+\vspace{1pt}
+
+\resumeSubItem{HWO-SLAPS: An End-to-End Pipeline for Dark Matter Subhalo Detectability and Optics Tests}{Adelphi University, Department of Physics, virtual. Sep. 2025. Host: Bryanne McDonough.}
 \resumeSubHeadingListEnd
 
 \subsection*{Contributed Conference Talks}
 \resumeSubHeadingListStart
-\resumeSubItem{The Cube: A Catalog-Free Spatio-Spectral Representation of the Sky}{Contributed talk, Kavli Astrophysics Symposium, ``Building the Next Generation of Astrophysical Discovery'' parallel session. Sep. 2026.}
-\vspace{2pt}
+\resumeSubItem{TheCube: A Catalog-Free Spatio-Spectral Representation of the Sky}{Kavli Astrophysics Symposium, ``Building the Next Generation of Astrophysical Discovery'' parallel session. Sep. 2026.}
+\vspace{1pt}
 
-\resumeSubItem{Determining PSF Stability Requirements for Low-Mass Dark Matter Subhalo Detection with the Habitable Worlds Observatory}{Contributed talk, \href{https://uobevents-national-astronomy-meeting-2026.eventsairsite.com/programme}{UK National Astronomy Meeting}, Birmingham, UK. 24 Jul. 2026.}
+\resumeSubItem{Determining PSF Stability Requirements for Low-Mass Dark Matter Subhalo Detection with the Habitable Worlds Observatory}{\href{https://uobevents-national-astronomy-meeting-2026.eventsairsite.com/programme}{UK National Astronomy Meeting}, Birmingham, UK. Jul. 2026.}
 \resumeSubHeadingListEnd
 
 \subsection*{Conference Posters}
 \resumeSubHeadingListStart
-\resumeSubItem{TheCube: A Continuous Spatio-Spectral Field of the Multi-Survey Sky}{Poster, \href{https://www.fundacion.udc.es/cosmology-conference-coruna-2026/}{New Frontiers in Cosmology}, A Coru\~na, Spain. Aug. 2026.}
-\vspace{2pt}
+\resumeSubItem{TheCube: A Continuous Spatio-Spectral Field of the Multi-Survey Sky}{\href{https://www.fundacion.udc.es/cosmology-conference-coruna-2026/}{New Frontiers in Cosmology}, A Coru\~na, Spain. Aug. 2026.}
+\vspace{1pt}
 
-\resumeSubItem{Forecasting PSF Stability Requirements for Low-Mass Dark Matter Subhalo Detection with the Habitable Worlds Observatory}{Poster, SPIE Astronomical Telescopes + Instrumentation, Copenhagen, Denmark. Jul. 2026.}
+\resumeSubItem{Forecasting PSF Stability Requirements for Low-Mass Dark Matter Subhalo Detection with the Habitable Worlds Observatory}{SPIE Astronomical Telescopes + Instrumentation, Copenhagen, Denmark. Jul. 2026.}
 \resumeSubHeadingListEnd
 
 %-----------Service-----------------
@@ -244,7 +261,7 @@
 \vspace{-5pt}
 \section{Public Engagement \& Outreach}
 \resumeSubHeadingListStart
-\resumeSubItem{From Idea to Orbit: How NASA Makes Space Exploration a Reality}{Public lecture, Public Open Evening, Institute of Astronomy, University of Cambridge. Jan. 2026.}
+\resumeSubItem{\href{https://www.youtube.com/watch?v=r_ATBMlGyJ0}{From Idea to Orbit: How NASA Makes Space Exploration a Reality}}{Public lecture, Public Open Evening, Institute of Astronomy, University of Cambridge. Jan. 2026.}
 \vspace{2pt}
 
 \resumeSubItem{International Women's Day School Outreach}{Group leader for astronomy workshops with schoolchildren, Institute of Astronomy, University of Cambridge. Mar. 2026.}
@@ -253,15 +270,15 @@
 %-----------Awards-----------------
 \vspace{-5pt}
 \section{Honors \& Awards}
-\resumeSubHeadingListStart
+\begin{itemize}[leftmargin=*, topsep=4pt, itemsep=6pt, parsep=0pt]
+\resumeSubItem{\href{https://antigravity.google/use-cases/science}{Google Antigravity for Science}}{Six months of research access (approx. \textbf{US\$1,200}). Nov. 2026.}
+
 \resumeSubItem{AJC Merit Research Scholarship}{\textbf{\$28,600}; Northeastern Undergraduate Research and Fellowships.}
-\vspace{2pt}
 
 \resumeSubItem{Physics Department Co-op Research Fellowship}{\textbf{\$6,500}; Northeastern Department of Physics.}
-\vspace{2pt}
 
 \resumeSubItem{Project-Based Exploration for the Advancement of Knowledge (PEAK) Summit Award}{\textbf{\$3,000}; Northeastern University Office of Undergraduate Research and Fellowships.}
-\resumeSubHeadingListEnd
+\end{itemize}
 
 %-----------Coursework-----------------
 %\vspace{-5pt}
